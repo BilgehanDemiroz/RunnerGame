@@ -1,0 +1,32 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / local outputs
+*.log
+startup_log.txt
+debug_run*.log
+run_output.txt
+runner_output.log
+
+# Save files (local)
+savegame.json
+**/savegame.json
+
+# Avalonia / build artifacts
+*.cache
+**/*.cache
+
